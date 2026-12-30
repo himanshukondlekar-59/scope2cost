@@ -1,0 +1,13 @@
+# Keep private data out of the public repository
+private/
+*.xlsx
+*.docx
+*.dwg
+*.dxf
+*.pdf
+!scope2cost/examples/maple_branch/plan.pdf
+takeoff*.csv
+*_marked.png
+approval.json
+__pycache__/
+.DS_Store
