@@ -1,0 +1,83 @@
+{
+ "sheet": "A-102",
+ "regions": [
+  {
+   "item_id": "FIN-CARPET",
+   "kind": "area",
+   "status": "new",
+   "face": "inner",
+   "rule": "whole floor, inside face of walls",
+   "printed_ft": [
+    "70'-0\"",
+    50
+   ],
+   "paths": [
+    [
+     [
+      71.2,
+      79
+     ],
+     [
+      701.2,
+      79
+     ],
+     [
+      701.2,
+      529
+     ],
+     [
+      71.2,
+      529
+     ]
+    ]
+   ]
+  },
+  {
+   "item_id": "FIN-PARTITION",
+   "kind": "length",
+   "status": "new",
+   "paths": [
+    [
+     [
+      71.2,
+      439
+     ],
+     [
+      341.2,
+      439
+     ]
+    ]
+   ]
+  },
+  {
+   "item_id": "FIN-BASE",
+   "kind": "length",
+   "status": "new",
+   "rule": "all walls of the room",
+   "paths": [
+    [
+     [
+      71.2,
+      79
+     ],
+     [
+      701.2,
+      79
+     ],
+     [
+      701.2,
+      529
+     ],
+     [
+      71.2,
+      529
+     ],
+     [
+      71.2,
+      79
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Maple Branch Library (invented sample)",
+  "location": "Harbor City",
+  "labor": "mixed",
+  "estimate_date": "2026-12-01",
+  "stage": "Test-fit",
+  "area_basis": "gross",
+  "areas": {"gross": 5250, "usable": 4820},
+  "settings": {"existing_tons": 5}
+}
