@@ -1,0 +1,22 @@
+{
+  "program": "Your program name",
+  "location_index": {"Your base city": 1.0},
+  "labor_index": {"open_shop": 1.0},
+  "annual_escalation": 0.0,
+  "markups": [],
+  "contingency_pct": 0,
+  "settings": {},
+  "measuring_rules": {},
+  "divisions": [],
+  "report": {"prepared_by": "", "color": "1F5C57"},
+  "exclusions": [],
+  "unused_area_items": [],
+  "likely_share": {},
+  "companions": [],
+  "always_address": [],
+  "choose_one": [],
+  "only_if_drawn": [],
+  "match_labor": [],
+  "condition_items": [],
+  "poor_condition_address": []
+}
