@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "scope2cost: early construction cost estimates from drawings"
-type: software
-authors:
-  - family-names: Kondlekar
-    given-names: Himanshu
-version: 0.8.0
-license: Apache-2.0
